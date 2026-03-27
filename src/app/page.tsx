@@ -97,7 +97,7 @@ const newArrivals: Product[] = [
     name: "Golden Hour",
     price: "$2,800",
     image:
-      "https://images.unsplash.com/photo-1566479179817-c0b5b4b4b1e5?w=600&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80",
   },
   {
     id: 8,
@@ -127,7 +127,7 @@ const articles: Article[] = [
     excerpt:
       "An exclusive look into the meticulous process of creating our signature silk evening gowns...",
     image:
-      "https://images.unsplash.com/photo-1550614000-4b9519e02a48?w=1200&q=80",
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80",
   },
 ];
 
